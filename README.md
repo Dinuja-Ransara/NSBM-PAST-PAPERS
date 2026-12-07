@@ -38,6 +38,15 @@
     </a>
   </p>
 
+  <br />
+
+  <!-- Animated Pixel Character + Exam Good Luck Banner -->
+  <p>
+    <img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="120" alt="Pixel Study Character" />
+  </p>
+
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2600&pause=1000&color=1BA94C&center=true&vCenter=true&width=760&height=50&lines=%F0%9F%8E%93+Good+Luck+with+Your+Exams%2C+NSBM+Students!+%F0%9F%9A%80;Stay+Focused+%E2%80%A2+Revise+Smart+%E2%80%A2+Ace+Every+Paper!+%E2%9C%A8" alt="Good Luck Banner" />
+
 </div>
 
 ---
